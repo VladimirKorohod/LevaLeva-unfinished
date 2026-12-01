@@ -1,0 +1,152 @@
+body {
+  padding: 0px;
+  margin: 0px;
+}
+.h1 {
+  font-family: monospace;
+  font-size: 500%;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 15px;
+  margin-left: 4.5%;
+}
+main {
+  display: flex;
+  gap: 0px;
+  margin: 0px;
+}
+.sideBar {
+  width: 20%;
+  text-align: center;
+}
+nav {
+  align-items: center;
+  font-family: monospace;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  position: relative;
+}
+nav a {
+  padding: 10px;
+  font-size: 140%;
+  color: black;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    padding 0.3s ease;
+  border-radius: 5px;
+}
+nav a:hover {
+  background-color: rgb(238, 238, 238);
+  padding: 12px;
+  border-color: darkblue;
+  border-style: none none solid none;
+}
+.cropImg {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+.icon {
+  position: absolute;
+  width: 5%;
+  right: 20px;
+}
+.banner {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+}
+
+.banner h1 {
+  font-family: monospace;
+  padding: 350px;
+  position: absolute;
+  top: 15%;
+  left: 18%;
+  transform: translate(-50%, -50%);
+  color: white;
+  z-index: 1;
+  font-size: 550%;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.banner p {
+  font-family: Arial, Helvetica, sans-serif;
+  position: absolute;
+  top: 55%;
+  left: 24%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 40px;
+  z-index: 1;
+  text-align: center;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.67);
+}
+.ce {
+  justify-content: center;
+}
+.table {
+  display: flex;
+  padding: 0px;
+  font-family: monospace;
+}
+.column {
+  text-align: center;
+  width: 200px;
+  border: 1px black solid;
+  border-style: none solid none none;
+}
+.column:last-child {
+  border: none;
+}
+.instance {
+  color: white;
+  margin: 10px;
+  background-color: green;
+  padding: 30px;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+.instance:hover {
+  background-color: lime;
+}
+.instance-none {
+  margin: 10px;
+  background-color: white;
+  padding: 30px;
+  border-radius: px;
+}
+footer {
+  margin: 0px;
+  color: white;
+  background-color: black;
+  font-family: monospace;
+  padding: 50px;
+}
+.fotflex {
+  display: flex;
+  gap: 300px;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+.footer-container {
+  display: block;
+  width: 250px;
+}
+.footer-div {
+  border: 1px white solid;
+  border-style: none none solid none;
+}
+.mid {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+.subtitle {
+  text-align: center;
+  font-family: monospace;
+}
